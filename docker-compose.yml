@@ -1,6 +1,6 @@
 services:
   paper-llama:
-    build: .
+    image: ghcr.io/colordojo/paper-llama:latest
     container_name: paper-llama
     restart: unless-stopped
     ports:
@@ -8,6 +8,9 @@ services:
     volumes:
       - data:/app/data
     # environment:
+    #   - TZ=Europe/Zurich  # Timezone to display activity logs
+    #   - SECRET_KEY=YourSecretKey  # Key used for auth tokens, auto-generated on every start if not set
+    #   - DEBUG=true  # Enable debug logging
     #   - LOGIN_RATE_LIMIT_PER_MINUTE=5  # Set login rate limit per minute per IP (<= 0 to disable)
     # If Ollama and Paperless-ngx are on the same docker network, you can link them here
     # networks:

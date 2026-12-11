@@ -20,7 +20,7 @@ type basis in the settings to allow the AI to generate new values if it didn't f
 
 You can deploy Paper Llama using Docker Compose. A basic `docker-compose.yml` file is provided in
 the repository. I recommend using a permanent volume for the database (/data) to persist the list of
-processed documents.
+processed documents and activity logs.
 
 ```bash
 docker-compose up -d
