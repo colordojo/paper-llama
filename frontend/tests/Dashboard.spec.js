@@ -241,6 +241,10 @@ describe('Dashboard Component', () => {
         expect(wrapper.vm.pendingCount).toBe(12);
         expect(wrapper.text()).toContain('Found 12 documents waiting to be processed');
 
+        const dialog = wrapper.find('[role="dialog"]');
+        expect(dialog.find('.bg-gray-500\\/75').exists()).toBe(true);
+        expect(dialog.find('.relative.z-10').exists()).toBe(true);
+
         // Confirm trigger
         api.triggerProcessing.mockResolvedValueOnce({});
         await wrapper.find('.modal-confirm').trigger('click');

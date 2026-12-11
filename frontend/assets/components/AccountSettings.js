@@ -18,7 +18,7 @@ export default {
                 </div>
 
                 <div class="border-t border-gray-100 pt-6">
-                    <h3 class="text-md font-medium text-gray-900 mb-4">Change Password</h3>
+                    <h3 class="text-base font-medium text-gray-900 mb-4">Change Password</h3>
                     <div class="space-y-4">
                         <div>
                             <label class="block text-sm font-medium text-gray-700">New Password</label>

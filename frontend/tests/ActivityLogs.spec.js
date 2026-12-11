@@ -171,6 +171,9 @@ describe('ActivityLogs Component', () => {
         await wrapper.vm.$nextTick();
 
         // Check modal contents
+        const dialog = wrapper.find('[role="dialog"]');
+        expect(dialog.find('.bg-gray-500\\/75').exists()).toBe(true);
+        expect(dialog.find('.relative.z-10').exists()).toBe(true);
         expect(wrapper.text()).toContain('AI Interaction — Document #1042');
         expect(wrapper.text()).toContain('System: Extract invoice data');
 
